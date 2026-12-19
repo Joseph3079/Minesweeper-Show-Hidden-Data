@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Minesweeper Show Hidden Data
 // @namespace    http://tampermonkey.net/
-// @version      2026-10-28
+// @version      2026-12-18
 // @updateURL    https://raw.githubusercontent.com/Joseph3079/Minesweeper-Show-Hidden-Data/refs/heads/main/main.js
 // @downloadURL  https://raw.githubusercontent.com/Joseph3079/Minesweeper-Show-Hidden-Data/refs/heads/main/main.js
 // @description  try to take over the world!
