@@ -774,7 +774,7 @@
                 if (event === "message") {
                     const proxiedCallback = function (e) {
                         //console.log(e.data.slice(0, 45));
-                        if (e.data.startsWith('42[') && e.data.slice(0, 65).includes('user')) {
+                        if (e.data.startsWith('42[') && e.data.slice(0, 95).includes('user')) {
                             const o = JSON.parse(e.data.slice(2));
                             console.log(o);
                             if (o[1] && o[1][2] && o[1][2][0] && typeof o[1][2][0].userStat == 'object' && window.location.href.indexOf('player') > 0) {
